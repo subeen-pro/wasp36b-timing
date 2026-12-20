@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these transit times or this code, please cite it as below."
+title: "WASP-36 b transit timing, 2010-2026: code and data"
+authors:
+  - family-names: Jeon
+    given-names: Subeen
+    affiliation: "Independent researcher"
+version: "1.0.0"
+date-released: 2026-12-20
+license: MIT
+keywords:
+  - exoplanets
+  - transit timing
+  - TESS
+  - WASP-36 b
+  - tidal decay
